@@ -1,0 +1,11 @@
+
+{
+  "name": "Gold CRT Robot",
+  "short_name": "Gold CRT",
+  "description": "Gold CRT Automated Trading Robot",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#101010",
+  "icons": []
+}
