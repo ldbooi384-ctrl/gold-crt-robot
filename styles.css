@@ -1,0 +1,164 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0c0e;
+  color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 760px;
+  margin: auto;
+  padding: 22px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 24px;
+}
+
+.eyebrow, small {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 5px 0;
+}
+
+h1 span {
+  color: #d9ad48;
+}
+
+.status {
+  font-size: 10px;
+  border: 1px solid #755d2c;
+  color: #e5bd63;
+  padding: 8px;
+  border-radius: 20px;
+}
+
+.panel, .tile {
+  background: #17191d;
+  border: 1px solid #292c32;
+  border-radius: 15px;
+  padding: 18px;
+  margin: 14px 0;
+}
+
+h2 {
+  font-size: 17px;
+  margin: 0 0 15px;
+}
+
+label {
+  display: block;
+  color: #c9c9c9;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  background: #0d0f12;
+  color: white;
+  border: 1px solid #393d45;
+  border-radius: 9px;
+  padding: 13px;
+  font-size: 15px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tile {
+  margin: 0;
+}
+
+.tile strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 17px;
+}
+
+.hint {
+  color: #a9adb5;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.signal {
+  padding: 14px;
+  background: #0d0f12;
+  border-radius: 10px;
+  color: #d9ad48;
+  margin-bottom: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.choice {
+  background: #292c32;
+  color: #ddd;
+}
+
+.choice.selected {
+  outline: 2px solid #d9ad48;
+  color: #f4cf7b;
+}
+
+.primary {
+  background: #c99b3d;
+  color: #111;
+}
+
+.secondary {
+  background: #343941;
+  color: white;
+  width: 100%;
+}
+
+.danger {
+  background: #7d2929;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 11px;
+  padding: 24px 0;
+}
+
+@media (min-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
