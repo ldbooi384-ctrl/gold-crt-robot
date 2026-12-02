@@ -1,0 +1,108 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Gold CRT Robot">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Gold CRT Robot</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">AUTOMATED TRADING SYSTEM</p>
+        <h1>GOLD <span>CRT</span> ROBOT</h1>
+      </div>
+      <div class="status" id="status">DISCONNECTED</div>
+    </header>
+
+    <section class="panel">
+      <h2>Trading Account</h2>
+
+      <label>Trading Platform
+        <select id="platform">
+          <option value="mt5">MetaTrader 5</option>
+          <option value="mt4">MetaTrader 4</option>
+          <option value="ctrader">cTrader</option>
+          <option value="other">Other supported broker</option>
+        </select>
+      </label>
+
+      <label>Broker Name
+        <input id="broker" placeholder="Enter broker name">
+      </label>
+
+      <div class="two">
+        <button class="choice selected" data-account="demo">DEMO</button>
+        <button class="choice" data-account="live">LIVE</button>
+      </div>
+
+      <button id="connect" class="secondary">
+        CHECK CONNECTION
+      </button>
+    </section>
+
+    <section class="grid">
+      <div class="tile">
+        <small>INSTRUMENT</small>
+        <strong>XAUUSD</strong>
+      </div>
+      <div class="tile">
+        <small>STRATEGY</small>
+        <strong>CRT</strong>
+      </div>
+      <div class="tile">
+        <small>RISK</small>
+        <strong>1%</strong>
+      </div>
+      <div class="tile">
+        <small>ACCOUNT</small>
+        <strong id="modeLabel">DEMO</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Robot Controls</h2>
+
+      <p id="robotMessage">
+        Robot stopped. No broker connected.
+      </p>
+
+      <div class="two">
+        <button id="start" class="primary">
+          START SCANNER
+        </button>
+        <button id="stop" class="danger">
+          STOP
+        </button>
+      </div>
+
+      <p class="hint">
+        Automatic order execution will be enabled only after
+        a verified broker integration is installed.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>CRT Market Analysis</h2>
+      <div id="signal" class="signal">
+        Waiting for market data...
+      </div>
+
+      <button id="analyse" class="secondary">
+        ANALYSE SAMPLE CANDLES
+      </button>
+    </section>
+
+    <footer>
+      Gold CRT Robot V1 · Trading involves risk.
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
